@@ -14,3 +14,8 @@
 
 - 대통령의 연설문: 대통령기록연구실 홈페이지에서 수집한 역대 퇴임 대통령들의 연설문 (president_speech.R)
 - Naver sentiment movie corpus v1.0: 네이버 영화 리뷰에서 스크랩한 데이터이며, 모두 140자 미만의 길이고, 0(Negative)과 1(Positive)로 라벨링 되어있음
+
+## Shiny APP
+
+## 데이터 전처리
+
